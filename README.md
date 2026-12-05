@@ -38,22 +38,22 @@ Total: **214,777** lines of code across **508** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 88,719 · **Forks**: 5,723 · **Open issues**: 2,090 · **Contributors**: 226
+- **Stars**: 88,837 · **Forks**: 5,732 · **Open issues**: 2,090 · **Contributors**: 226
 
 ## Totals (cumulative)
 
-- **Releases**: 532 · **Merged PRs**: 898 · **Open PRs**: 788 · **Closed issues**: 1129 · **Open issues**: 961 · **Commits**: 3088
+- **Releases**: 532 · **Merged PRs**: 898 · **Open PRs**: 794 · **Closed issues**: 1129 · **Open issues**: 961 · **Commits**: 3088
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 68 | 54 | 196 | 20 | 108 | 166 |
-| last60d | 2026-10-05 | 100 | 140 | 403 | 66 | 243 | 404 |
-| 90d | 2026-09-05 | 100 | 232 | 562 | 170 | 380 | 705 |
-| last180d | 2026-06-07 | 100 | 406 | 722 | 498 | 647 | 1334 |
-| 360d | 2025-12-09 | 100 | 897 | 783 | 1129 | 961 | 2165 |
-| last720d | 2024-12-14 | 100 | 897 | 783 | 1129 | 961 | 3088 |
+| 30d | 2026-11-05 | 67 | 50 | 199 | 19 | 106 | 166 |
+| last60d | 2026-10-06 | 100 | 135 | 408 | 65 | 244 | 404 |
+| 90d | 2026-09-06 | 100 | 232 | 562 | 166 | 380 | 705 |
+| last180d | 2026-06-08 | 100 | 404 | 728 | 495 | 643 | 1334 |
+| 360d | 2025-12-10 | 100 | 897 | 789 | 1129 | 961 | 2165 |
+| last720d | 2024-12-15 | 100 | 897 | 789 | 1129 | 961 | 3088 |
 
 ## Release assets
 
@@ -95,6 +95,16 @@ Total: **214,777** lines of code across **508** files in the top 5 languages.
 | [rtk_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_amd64.deb) | 5.2 MiB | `runtime/deb/amd64` |
 | [rtk_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_arm64.deb) | 4.4 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/rtk). **6** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.3.0` | ✅ latest |
+| Nix unstable | `1.2.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.2.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for rtk lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `rtk` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +114,4 @@ Install metadata for rtk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:20:08Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:04:01Z._
