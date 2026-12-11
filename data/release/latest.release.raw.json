@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3254,
       "digest": "sha256:d64c824f3afc7d0bcf357dab5dfb55703ec6a53b4b556358d96cea0044504e8d",
-      "download_count": 82432,
+      "download_count": 90116,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:48Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 6433962,
       "digest": "sha256:7462429dd6d93bfad197c34e80b7fea03b159a902aeada15badad04d09501477",
-      "download_count": 93,
+      "download_count": 99,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-1.3.0-1.aarch64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7189865,
       "digest": "sha256:14face9ee1900cde22309296746e6ac22534d320fab49f55c02eea8ed08ea675",
-      "download_count": 186,
+      "download_count": 204,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-1.3.0-1.x86_64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6121056,
       "digest": "sha256:f815ede4d19294150fb4d5cd6be337a2007ac621b8d3f669f5c9dce7996ef134",
-      "download_count": 39182,
+      "download_count": 42512,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6440291,
       "digest": "sha256:85f401e991136827a447fa0e0441cf85e69d5ef0b2a99d94a825a9fae3b2192b",
-      "download_count": 2302,
+      "download_count": 2788,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6482380,
       "digest": "sha256:82c3f2e3e60dc11f7e2c55656ca262fd52108ebe521f5cd3cae90c6a17691dc9",
-      "download_count": 2989,
+      "download_count": 3380,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-unknown-linux-musl.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5530181,
       "digest": "sha256:156d7ee6a840348793ff1258d7ebae48e46293c1e579df494c2c02644975fb11",
-      "download_count": 71,
+      "download_count": 76,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-1.3.0-1.aarch64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6155466,
       "digest": "sha256:c6c5f0e26c01dd8fa4c7cb679e915cf6b4930a6fb279226fb7b1ef393e112e0c",
-      "download_count": 110,
+      "download_count": 120,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-1.3.0-1.x86_64.rpm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5216981,
       "digest": "sha256:a6c8188d84e0f412418748febb2fe9ae819bf79974d7822384b072a7f9de10fc",
-      "download_count": 3559,
+      "download_count": 4034,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-apple-darwin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 5481033,
       "digest": "sha256:3b25b27eb22eb07d0d2f65cff338efb93aa96aae6f2e37c92e5c824db848f125",
-      "download_count": 1963,
+      "download_count": 2277,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5568101,
       "digest": "sha256:432098dc93120f5645c6e69c7b2b5bbd50f754fd0139fcac4faa35dcdd71b68e",
-      "download_count": 662,
+      "download_count": 766,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-unknown-linux-musl.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 5653192,
       "digest": "sha256:ba587b28643cdb883985b9546a8c919ca115f443c18d423549276f3211ae9fcb",
-      "download_count": 1944,
+      "download_count": 2222,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-apple-darwin.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5935452,
       "digest": "sha256:dafffdafcaf7213a5ce125e5d1ffe17207ce93bbb7b69214199b0bef11dc1341",
-      "download_count": 6055,
+      "download_count": 6714,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-pc-windows-msvc.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 6200491,
       "digest": "sha256:e24a74d05cc66fe7e4eaa31421198314bbb68ad434570141808c58ee2bf4035a",
-      "download_count": 10271,
+      "download_count": 11745,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-unknown-linux-musl.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 5530181,
       "digest": "sha256:156d7ee6a840348793ff1258d7ebae48e46293c1e579df494c2c02644975fb11",
-      "download_count": 48,
+      "download_count": 51,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss.aarch64.rpm"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 6155466,
       "digest": "sha256:c6c5f0e26c01dd8fa4c7cb679e915cf6b4930a6fb279226fb7b1ef393e112e0c",
-      "download_count": 45,
+      "download_count": 52,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss.x86_64.rpm"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 4719404,
       "digest": "sha256:46aee9a5e80b182a60b3c3b3f75d4265ba01fe63e99814011cbec7cdbfab9c0c",
-      "download_count": 180,
+      "download_count": 200,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_1.3.0-1_amd64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 3967728,
       "digest": "sha256:d210b5e13b9b426f348248fb6b425c4739e62c38ff23b0bf7fb828c9365c353a",
-      "download_count": 53,
+      "download_count": 56,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_1.3.0-1_arm64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 4719404,
       "digest": "sha256:46aee9a5e80b182a60b3c3b3f75d4265ba01fe63e99814011cbec7cdbfab9c0c",
-      "download_count": 71,
+      "download_count": 82,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_amd64.deb"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 3967728,
       "digest": "sha256:d210b5e13b9b426f348248fb6b425c4739e62c38ff23b0bf7fb828c9365c353a",
-      "download_count": 50,
+      "download_count": 54,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_arm64.deb"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 7518569,
       "digest": "sha256:4e2166cb510674407831f0e2aae3e1977bc370ca95a10d3e588a27a1ac86e169",
-      "download_count": 227,
+      "download_count": 244,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-aarch64-apple-darwin.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 8198815,
       "digest": "sha256:f1c3ca95547ada8bfe4e21bcdae2456a8f33213f6e883336ea6ad8a57a0132f3",
-      "download_count": 63,
+      "download_count": 67,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-aarch64-unknown-linux-gnu.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 8265664,
       "digest": "sha256:a35f59d9a3cfb20740f3c3845aa81001addce5cffe96d8c267e5ea9fdc67e05f",
-      "download_count": 72,
+      "download_count": 79,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-aarch64-unknown-linux-musl.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 7737516,
       "digest": "sha256:cf05c5b3672864530c16bf4537b6736a966bc3799e3887be084ab31d7bc4ef86",
-      "download_count": 52,
+      "download_count": 61,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-x86_64-apple-darwin.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 6927879,
       "digest": "sha256:d24223ad86b2e3ad258f985f476ac61b662449bf0da38527ca2ff2d15d639c55",
-      "download_count": 314,
+      "download_count": 337,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-x86_64-pc-windows-msvc.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 8659293,
       "digest": "sha256:bbd7f923ae5f9b499c415a3e8c243eba6b628d9e57b2874298ff095510e16049",
-      "download_count": 535,
+      "download_count": 577,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-x86_64-unknown-linux-musl.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 6632092,
       "digest": "sha256:c60a043078b119053d9ddad781778007f1483e78e567900a3218dc5a48b6ee2f",
-      "download_count": 1574,
+      "download_count": 1724,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-apple-darwin.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 6992194,
       "digest": "sha256:350863b6a2ad31f6a359b4ce63a644e3fe859be6fd070dd0ea971b2bd4c0b971",
-      "download_count": 34985,
+      "download_count": 38316,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-pc-windows-msvc.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 7245761,
       "digest": "sha256:cdef84131115926a1a9c42aa4ec24cdadfac430d757f90424d3c07876aa83163",
-      "download_count": 77285,
+      "download_count": 85437,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-unknown-linux-musl.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 6433962,
       "digest": "sha256:7462429dd6d93bfad197c34e80b7fea03b159a902aeada15badad04d09501477",
-      "download_count": 42,
+      "download_count": 47,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk.aarch64.rpm"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 7189865,
       "digest": "sha256:14face9ee1900cde22309296746e6ac22534d320fab49f55c02eea8ed08ea675",
-      "download_count": 73,
+      "download_count": 82,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk.x86_64.rpm"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 5446144,
       "digest": "sha256:76d354e8ba3761d07d426122ea3561613419e8554dd72c426e791fcff1cc3864",
-      "download_count": 275,
+      "download_count": 312,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_1.3.0-1_amd64.deb"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 4566104,
       "digest": "sha256:125004d262077f34e4f181ad5b5f9fc4ee43788dbfe821e22e522760ff40423e",
-      "download_count": 66,
+      "download_count": 70,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_1.3.0-1_arm64.deb"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 5446144,
       "digest": "sha256:76d354e8ba3761d07d426122ea3561613419e8554dd72c426e791fcff1cc3864",
-      "download_count": 309,
+      "download_count": 336,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_amd64.deb"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 4566104,
       "digest": "sha256:125004d262077f34e4f181ad5b5f9fc4ee43788dbfe821e22e522760ff40423e",
-      "download_count": 69,
+      "download_count": 73,
       "created_at": "2026-11-30T08:15:48Z",
       "updated_at": "2026-11-30T08:15:49Z",
       "browser_download_url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_arm64.deb"
