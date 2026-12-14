@@ -14,11 +14,11 @@ x install rtk
 
 ## Code insight
 
-Total: **218,166** lines of code across **510** files in the top 5 languages.
+Total: **218,393** lines of code across **510** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 201,996 | 8,565 | 19,158 | 344 |
+| Rust | 202,223 | 8,565 | 19,191 | 344 |
 | Json | 7,553 | 0 | 0 | 55 |
 | Sh | 3,210 | 543 | 802 | 19 |
 | Toml | 2,772 | 378 | 283 | 83 |
@@ -32,28 +32,28 @@ Total: **218,166** lines of code across **510** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `dev-1.4.0-rc.721` (2026-11-30)
+- **Latest**: `dev-1.4.0-rc.722` (2026-11-30)
 - **Last commit**: 2026-12-13
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 89,743 · **Forks**: 5,810 · **Open issues**: 2,106 · **Contributors**: 230
+- **Stars**: 89,848 · **Forks**: 5,821 · **Open issues**: 2,107 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 539 · **Merged PRs**: 910 · **Open PRs**: 814 · **Closed issues**: 1134 · **Open issues**: 972 · **Commits**: 3137
+- **Releases**: 540 · **Merged PRs**: 911 · **Open PRs**: 792 · **Closed issues**: 1160 · **Open issues**: 947 · **Commits**: 3145
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 58 | 42 | 202 | 19 | 89 | 84 |
-| last60d | 2026-10-14 | 100 | 124 | 399 | 61 | 227 | 346 |
-| 90d | 2026-09-14 | 100 | 216 | 553 | 134 | 353 | 582 |
-| last180d | 2026-06-16 | 100 | 408 | 746 | 465 | 634 | 1322 |
-| 360d | 2025-12-18 | 100 | 909 | 809 | 1134 | 972 | 2201 |
-| last720d | 2024-12-23 | 100 | 909 | 809 | 1134 | 972 | 3137 |
+| 30d | 2026-11-14 | 59 | 42 | 203 | 18 | 90 | 88 |
+| last60d | 2026-10-15 | 100 | 121 | 402 | 61 | 222 | 350 |
+| 90d | 2026-09-15 | 100 | 214 | 551 | 132 | 350 | 587 |
+| last180d | 2026-06-17 | 100 | 407 | 724 | 487 | 609 | 1327 |
+| 360d | 2025-12-19 | 100 | 910 | 787 | 1160 | 947 | 2206 |
+| last720d | 2024-12-24 | 100 | 910 | 787 | 1160 | 947 | 3145 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for rtk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:54:00Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:28:00Z._
