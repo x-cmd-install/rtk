@@ -14,12 +14,12 @@ x install rtk
 
 ## Code insight
 
-Total: **228,682** lines of code across **527** files in the top 5 languages.
+Total: **228,680** lines of code across **527** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 212,367 | 8,584 | 19,897 | 360 |
-| Json | 7,695 | 0 | 0 | 56 |
+| Json | 7,693 | 0 | 0 | 56 |
 | Sh | 3,210 | 543 | 802 | 19 |
 | Toml | 2,775 | 378 | 284 | 83 |
 | TypeScript | 1,030 | 357 | 203 | 9 |
@@ -32,68 +32,68 @@ Total: **228,682** lines of code across **527** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `dev-1.4.0-rc.725` (2026-11-30)
-- **Last commit**: 2026-12-15
+- **Latest**: `dev-1.4.1-rc.728` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 89,990 · **Forks**: 5,837 · **Open issues**: 2,114 · **Contributors**: 230
+- **Stars**: 90,091 · **Forks**: 5,851 · **Open issues**: 2,115 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 543 · **Merged PRs**: 914 · **Open PRs**: 803 · **Closed issues**: 1160 · **Open issues**: 954 · **Commits**: 3153
+- **Releases**: 545 · **Merged PRs**: 917 · **Open PRs**: 808 · **Closed issues**: 1160 · **Open issues**: 955 · **Commits**: 3155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 62 | 44 | 211 | 18 | 96 | 93 |
-| last60d | 2026-10-16 | 100 | 124 | 406 | 59 | 217 | 355 |
-| 90d | 2026-09-16 | 100 | 217 | 560 | 132 | 356 | 592 |
-| last180d | 2026-06-18 | 100 | 405 | 734 | 482 | 613 | 1332 |
-| 360d | 2025-12-20 | 100 | 913 | 798 | 1160 | 954 | 2211 |
-| last720d | 2024-12-25 | 100 | 913 | 798 | 1160 | 954 | 3153 |
+| 30d | 2026-11-16 | 64 | 44 | 211 | 15 | 94 | 94 |
+| last60d | 2026-10-17 | 100 | 126 | 400 | 56 | 212 | 356 |
+| 90d | 2026-09-17 | 100 | 220 | 562 | 130 | 353 | 593 |
+| last180d | 2026-06-19 | 100 | 404 | 738 | 478 | 614 | 1333 |
+| 360d | 2025-12-21 | 100 | 916 | 802 | 1160 | 955 | 2212 |
+| last720d | 2024-12-26 | 100 | 916 | 802 | 1160 | 955 | 3155 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/checksums.txt) | 3.2 KiB | `other` |
-| [rtk-1.3.0-1.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-1.3.0-1.aarch64.rpm) | 6.1 MiB | `runtime/rpm/aarch64` |
-| [rtk-1.3.0-1.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-1.3.0-1.x86_64.rpm) | 6.9 MiB | `runtime/rpm/x86_64` |
-| [rtk-aarch64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-apple-darwin.tar.gz) | 5.8 MiB | `native/darwin/arm64` |
-| [rtk-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-unknown-linux-gnu.tar.gz) | 6.1 MiB | `native/linux/arm64/glibc` |
-| [rtk-aarch64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-aarch64-unknown-linux-musl.tar.gz) | 6.2 MiB | `native/linux/arm64/musl` |
-| [rtk-oss-1.3.0-1.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-1.3.0-1.aarch64.rpm) | 5.3 MiB | `runtime/rpm/aarch64` |
-| [rtk-oss-1.3.0-1.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-1.3.0-1.x86_64.rpm) | 5.9 MiB | `runtime/rpm/x86_64` |
-| [rtk-oss-aarch64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-apple-darwin.tar.gz) | 5.0 MiB | `native/darwin/arm64` |
-| [rtk-oss-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-unknown-linux-gnu.tar.gz) | 5.2 MiB | `native/linux/arm64/glibc` |
-| [rtk-oss-aarch64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-aarch64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/arm64/musl` |
-| [rtk-oss-x86_64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-apple-darwin.tar.gz) | 5.4 MiB | `native/darwin/x64` |
-| [rtk-oss-x86_64-pc-windows-msvc.zip](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-pc-windows-msvc.zip) | 5.7 MiB | `native/win/x64` |
-| [rtk-oss-x86_64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-unknown-linux-musl.tar.gz) | 5.9 MiB | `native/linux/x64/musl` |
-| [rtk-oss.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss.aarch64.rpm) | 5.3 MiB | `runtime/rpm/aarch64` |
-| [rtk-oss.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss.x86_64.rpm) | 5.9 MiB | `runtime/rpm/x86_64` |
-| [rtk-oss_1.3.0-1_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_1.3.0-1_amd64.deb) | 4.5 MiB | `runtime/deb/amd64` |
-| [rtk-oss_1.3.0-1_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_1.3.0-1_arm64.deb) | 3.8 MiB | `runtime/deb/arm64` |
-| [rtk-oss_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_amd64.deb) | 4.5 MiB | `runtime/deb/amd64` |
-| [rtk-oss_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss_arm64.deb) | 3.8 MiB | `runtime/deb/arm64` |
-| [rtk-proxy-aarch64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-aarch64-apple-darwin.tar.gz) | 7.2 MiB | `native/darwin/arm64` |
-| [rtk-proxy-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-aarch64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/arm64/glibc` |
-| [rtk-proxy-aarch64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-aarch64-unknown-linux-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
-| [rtk-proxy-x86_64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-x86_64-apple-darwin.tar.gz) | 7.4 MiB | `native/darwin/x64` |
-| [rtk-proxy-x86_64-pc-windows-msvc.zip](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-x86_64-pc-windows-msvc.zip) | 6.6 MiB | `native/win/x64` |
-| [rtk-proxy-x86_64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-proxy-x86_64-unknown-linux-musl.tar.gz) | 8.3 MiB | `native/linux/x64/musl` |
-| [rtk-x86_64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-apple-darwin.tar.gz) | 6.3 MiB | `native/darwin/x64` |
-| [rtk-x86_64-pc-windows-msvc.zip](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-pc-windows-msvc.zip) | 6.7 MiB | `native/win/x64` |
-| [rtk-x86_64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-x86_64-unknown-linux-musl.tar.gz) | 6.9 MiB | `native/linux/x64/musl` |
-| [rtk.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk.aarch64.rpm) | 6.1 MiB | `runtime/rpm/aarch64` |
-| [rtk.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk.x86_64.rpm) | 6.9 MiB | `runtime/rpm/x86_64` |
-| [rtk_1.3.0-1_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_1.3.0-1_amd64.deb) | 5.2 MiB | `runtime/deb/amd64` |
-| [rtk_1.3.0-1_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_1.3.0-1_arm64.deb) | 4.4 MiB | `runtime/deb/arm64` |
-| [rtk_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_amd64.deb) | 5.2 MiB | `runtime/deb/amd64` |
-| [rtk_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk_arm64.deb) | 4.4 MiB | `runtime/deb/arm64` |
+| [checksums.txt](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/checksums.txt) | 3.2 KiB | `other` |
+| [rtk-1.4.0-1.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-1.4.0-1.aarch64.rpm) | 6.4 MiB | `runtime/rpm/aarch64` |
+| [rtk-1.4.0-1.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-1.4.0-1.x86_64.rpm) | 7.2 MiB | `runtime/rpm/x86_64` |
+| [rtk-aarch64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-apple-darwin.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
+| [rtk-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-unknown-linux-gnu.tar.gz) | 6.4 MiB | `native/linux/arm64/glibc` |
+| [rtk-aarch64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-unknown-linux-musl.tar.gz) | 6.5 MiB | `native/linux/arm64/musl` |
+| [rtk-oss-1.4.0-1.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-1.4.0-1.aarch64.rpm) | 5.4 MiB | `runtime/rpm/aarch64` |
+| [rtk-oss-1.4.0-1.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-1.4.0-1.x86_64.rpm) | 6.1 MiB | `runtime/rpm/x86_64` |
+| [rtk-oss-aarch64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-apple-darwin.tar.gz) | 5.1 MiB | `native/darwin/arm64` |
+| [rtk-oss-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-unknown-linux-gnu.tar.gz) | 5.4 MiB | `native/linux/arm64/glibc` |
+| [rtk-oss-aarch64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-aarch64-unknown-linux-musl.tar.gz) | 5.5 MiB | `native/linux/arm64/musl` |
+| [rtk-oss-x86_64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-apple-darwin.tar.gz) | 5.6 MiB | `native/darwin/x64` |
+| [rtk-oss-x86_64-pc-windows-msvc.zip](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-pc-windows-msvc.zip) | 5.9 MiB | `native/win/x64` |
+| [rtk-oss-x86_64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss-x86_64-unknown-linux-musl.tar.gz) | 6.1 MiB | `native/linux/x64/musl` |
+| [rtk-oss.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss.aarch64.rpm) | 5.4 MiB | `runtime/rpm/aarch64` |
+| [rtk-oss.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss.x86_64.rpm) | 6.1 MiB | `runtime/rpm/x86_64` |
+| [rtk-oss_1.4.0-1_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_amd64.deb) | 4.6 MiB | `runtime/deb/amd64` |
+| [rtk-oss_1.4.0-1_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_1.4.0-1_arm64.deb) | 3.9 MiB | `runtime/deb/arm64` |
+| [rtk-oss_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_amd64.deb) | 4.6 MiB | `runtime/deb/amd64` |
+| [rtk-oss_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-oss_arm64.deb) | 3.9 MiB | `runtime/deb/arm64` |
+| [rtk-proxy-aarch64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-aarch64-apple-darwin.tar.gz) | 7.2 MiB | `native/darwin/arm64` |
+| [rtk-proxy-aarch64-unknown-linux-gnu.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-aarch64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/arm64/glibc` |
+| [rtk-proxy-aarch64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-aarch64-unknown-linux-musl.tar.gz) | 7.9 MiB | `native/linux/arm64/musl` |
+| [rtk-proxy-x86_64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-x86_64-apple-darwin.tar.gz) | 7.4 MiB | `native/darwin/x64` |
+| [rtk-proxy-x86_64-pc-windows-msvc.zip](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-x86_64-pc-windows-msvc.zip) | 6.6 MiB | `native/win/x64` |
+| [rtk-proxy-x86_64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-proxy-x86_64-unknown-linux-musl.tar.gz) | 8.3 MiB | `native/linux/x64/musl` |
+| [rtk-x86_64-apple-darwin.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-apple-darwin.tar.gz) | 6.7 MiB | `native/darwin/x64` |
+| [rtk-x86_64-pc-windows-msvc.zip](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-pc-windows-msvc.zip) | 7.1 MiB | `native/win/x64` |
+| [rtk-x86_64-unknown-linux-musl.tar.gz](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-x86_64-unknown-linux-musl.tar.gz) | 7.3 MiB | `native/linux/x64/musl` |
+| [rtk.aarch64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk.aarch64.rpm) | 6.4 MiB | `runtime/rpm/aarch64` |
+| [rtk.x86_64.rpm](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk.x86_64.rpm) | 7.2 MiB | `runtime/rpm/x86_64` |
+| [rtk_1.4.0-1_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_1.4.0-1_amd64.deb) | 5.4 MiB | `runtime/deb/amd64` |
+| [rtk_1.4.0-1_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_1.4.0-1_arm64.deb) | 4.6 MiB | `runtime/deb/arm64` |
+| [rtk_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_amd64.deb) | 5.4 MiB | `runtime/deb/amd64` |
+| [rtk_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_arm64.deb) | 4.6 MiB | `runtime/deb/arm64` |
 
 ## Improve this data
 
@@ -104,4 +104,4 @@ Install metadata for rtk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:45:03Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:08:23Z._
