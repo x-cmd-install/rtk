@@ -32,28 +32,28 @@ Total: **228,680** lines of code across **527** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `dev-1.4.1-rc.728` (2026-12-16)
-- **Last commit**: 2026-12-16
+- **Latest**: `dev-1.4.1-rc.735` (2026-12-16)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 35
 
 ## Popularity
 
-- **Stars**: 90,091 · **Forks**: 5,851 · **Open issues**: 2,115 · **Contributors**: 230
+- **Stars**: 90,137 · **Forks**: 5,853 · **Open issues**: 2,116 · **Contributors**: 230
 
 ## Totals (cumulative)
 
-- **Releases**: 545 · **Merged PRs**: 917 · **Open PRs**: 808 · **Closed issues**: 1160 · **Open issues**: 955 · **Commits**: 3155
+- **Releases**: 547 · **Merged PRs**: 924 · **Open PRs**: 801 · **Closed issues**: 1161 · **Open issues**: 955 · **Commits**: 3169
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 64 | 44 | 211 | 15 | 94 | 94 |
-| last60d | 2026-10-17 | 100 | 126 | 400 | 56 | 212 | 356 |
-| 90d | 2026-09-17 | 100 | 220 | 562 | 130 | 353 | 593 |
-| last180d | 2026-06-19 | 100 | 404 | 738 | 478 | 614 | 1333 |
-| 360d | 2025-12-21 | 100 | 916 | 802 | 1160 | 955 | 2212 |
-| last720d | 2024-12-26 | 100 | 916 | 802 | 1160 | 955 | 3155 |
+| 30d | 2026-11-17 | 64 | 50 | 203 | 14 | 93 | 101 |
+| last60d | 2026-10-18 | 100 | 130 | 390 | 52 | 209 | 363 |
+| 90d | 2026-09-18 | 100 | 227 | 546 | 128 | 350 | 600 |
+| last180d | 2026-06-20 | 100 | 411 | 732 | 477 | 615 | 1340 |
+| 360d | 2025-12-22 | 100 | 923 | 796 | 1161 | 955 | 2219 |
+| last720d | 2024-12-27 | 100 | 923 | 796 | 1161 | 955 | 3169 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for rtk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:08:23Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:42:39Z._
