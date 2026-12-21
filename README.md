@@ -38,22 +38,22 @@ Total: **228,685** lines of code across **527** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 90,426 · **Forks**: 5,889 · **Open issues**: 2,123 · **Contributors**: 231
+- **Stars**: 90,544 · **Forks**: 5,894 · **Open issues**: 2,125 · **Contributors**: 231
 
 ## Totals (cumulative)
 
-- **Releases**: 548 · **Merged PRs**: 925 · **Open PRs**: 819 · **Closed issues**: 1161 · **Open issues**: 962 · **Commits**: 3172
+- **Releases**: 548 · **Merged PRs**: 925 · **Open PRs**: 819 · **Closed issues**: 1161 · **Open issues**: 964 · **Commits**: 3172
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 54 | 36 | 204 | 11 | 86 | 103 |
-| last60d | 2026-10-21 | 100 | 111 | 389 | 40 | 200 | 365 |
-| 90d | 2026-09-21 | 100 | 205 | 549 | 119 | 345 | 602 |
-| last180d | 2026-06-23 | 100 | 410 | 750 | 470 | 618 | 1342 |
-| 360d | 2025-12-25 | 100 | 924 | 814 | 1161 | 962 | 2221 |
-| last720d | 2024-12-30 | 100 | 924 | 814 | 1161 | 962 | 3172 |
+| 30d | 2026-11-21 | 49 | 35 | 206 | 10 | 85 | 75 |
+| last60d | 2026-10-22 | 100 | 110 | 391 | 40 | 200 | 321 |
+| 90d | 2026-09-22 | 100 | 203 | 550 | 114 | 343 | 553 |
+| last180d | 2026-06-24 | 100 | 410 | 745 | 467 | 619 | 1297 |
+| 360d | 2025-12-26 | 100 | 924 | 814 | 1161 | 964 | 2221 |
+| last720d | 2024-12-31 | 100 | 924 | 814 | 1161 | 964 | 3172 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for rtk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:15:45Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:52:04Z._
