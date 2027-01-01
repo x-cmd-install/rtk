@@ -38,22 +38,22 @@ x install rtk
 
 ## 流行度
 
-- **Star**: 91,929 · **Fork**: 5,978 · **开放 issue**: 2,143 · **贡献者**: 230
+- **Star**: 92,028 · **Fork**: 5,986 · **开放 issue**: 2,143 · **贡献者**: 230
 
 ## 累计统计
 
-- **发布数**: 553 · **已合并 PR**: 937 · **开放 PR**: 813 · **已关闭 issue**: 1175 · **开放 issue**: 968 · **提交数**: 3207
+- **发布数**: 553 · **已合并 PR**: 937 · **开放 PR**: 812 · **已关闭 issue**: 1175 · **开放 issue**: 968 · **提交数**: 3207
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 22 | 31 | 140 | 1 | 56 | 57 |
-| last60d | 2026-11-01 | 100 | 99 | 353 | 28 | 162 | 250 |
-| 90d | 2026-10-02 | 100 | 186 | 533 | 84 | 302 | 501 |
-| last180d | 2026-07-04 | 100 | 403 | 746 | 426 | 600 | 1242 |
-| 360d | 2026-01-05 | 100 | 937 | 813 | 1175 | 968 | 2238 |
-| last720d | 2025-01-10 | 100 | 937 | 813 | 1175 | 968 | 3207 |
+| 30d | 2026-12-02 | 21 | 25 | 132 | 1 | 53 | 57 |
+| last60d | 2026-11-02 | 94 | 98 | 339 | 28 | 161 | 250 |
+| 90d | 2026-10-03 | 100 | 185 | 523 | 76 | 293 | 501 |
+| last180d | 2026-07-05 | 100 | 402 | 745 | 422 | 597 | 1242 |
+| 360d | 2026-01-06 | 100 | 937 | 812 | 1175 | 968 | 2238 |
+| last720d | 2025-01-11 | 100 | 937 | 812 | 1175 | 968 | 3207 |
 
 ## Release 资产
 
@@ -95,16 +95,6 @@ x install rtk
 | [rtk_amd64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_amd64.deb) | 5.4 MiB | `runtime/deb/amd64` |
 | [rtk_arm64.deb](https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk_arm64.deb) | 4.6 MiB | `runtime/deb/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/rtk) 上共有 **18** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.4.0` | ✅ latest |
-| Nix unstable | `1.3.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.4.0` | ✅ latest |
-
 ## 改进这些数据
 
 rtk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `rtk` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -114,4 +104,4 @@ rtk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:44:32Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:11:03Z._
